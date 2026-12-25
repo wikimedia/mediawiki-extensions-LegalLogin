@@ -1,0 +1,41 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"log-name-legallogin": "قانونی لاگ ان",
+	"log-description-legallogin": "ایہہ منظور شدہ قانونی لاگ ان پالیسیاں تے جواب ݙتے ڳئے سوالاں دی لاگ ہے۔",
+	"legallogin": "LegalLogin",
+	"legallogin-desc": "ایہ توسیع اکاؤنٹ بݨاوݨ اتے لاگ ان ویلے قانونی پالیسیاں منݨ اتے آزمائشی سوالاں دے درست جواب دی لوڑ رکھدی ہے",
+	"legallogin-policy-checkbox-label": "میں $1 پڑھ گھدی ہے اتے منظور کریندا ہاں",
+	"legallogin-policy-text-caption": "(نظرثانی $1؛ $2)",
+	"legallogin-policy-full-page-view": "مکمل صفحہ وچ پڑھݨ کیتے اتھاں کلک کرو",
+	"legallogin-true-answer-label": "سچ",
+	"legallogin-false-answer-label": "کوڑ",
+	"legallogin-extra-fields-required-for-account-creation": "کھاتہ بݨاوݨ کیتے قانونی لاگ ان دے ودھیک خانے لوڑ ہن",
+	"legallogin-extra-fields-were-changed": "قانونی لاگ ان دے خانے بدلے ڳئے",
+	"legallogin-policy-must-be-read": "منظور کرݨ توں پہلے تہاکوں '$1' پالیسی پڑھݨی پوندی ہے",
+	"legallogin-policy-must-be-accepted": "منگی کارروائی کیتے تہاکوں '$1' پالیسی منظور کرݨی پوندی ہے",
+	"legallogin-incorrect-answer-on-question": "سوال '$1' تے تہاݙا جواب غلط ہے",
+	"legallogin-logentry-policy": "$1 شناخت: $2، لوڑ: $3، اسکرول کیتا: $4، کھولیا: $5، منظور کیتا: $6",
+	"legallogin-logentry-login": "$1 شناخت: $2، کھولیا: $3",
+	"legallogin-logentry-question": "$1 جواب: $2",
+	"legallogin-complete-checkboxes": "جاری رکھݨ کیتے چیک باکس درست مکمل کرو",
+	"legallogin-submit": "جمع کرو",
+	"legallogin-close": "بند کرو",
+	"legallogin-yes": "ہا",
+	"legallogin-no": "کائنی",
+	"legallogin-js-should-be-enabled": "سائٹ کیتے JavaScript فعال ہووݨ لوڑیندا ہے",
+	"legallogin-policies-must-be-accepted": "تہاکوں قانونی لاگ ان پالیسیاں منظور کرݨیاں چاہیدیاں ہن",
+	"legallogin-policy-apirequest-label": "میں '$1' پالیسی پڑھ گھدی ہے اتے منظور کریندا ہاں",
+	"legallogin-policy-apirequest-help": "چیک باکس جو تساں شرطاں من گھدیاں ہن",
+	"legallogin-question-apirequest-label": "ایں سوال دا جواب ݙیوو: $1",
+	"legallogin-question-apirequest-help": "حفاظتی سوال جیندا لاگ ان کیتے صحیح جواب ݙیوݨا پوسی",
+	"logentry-legallogin-accept": "{{GENDER:$2|ورتݨ آلا|ورتݨ آلی}} $1 {{PLURAL:$4|پالیسی|پالیسیاں}} $5 قبول کیتیاں اتے {{PLURAL:$6|سوال|سوالاں}} $7 دا جواب ݙتا۔ پچھلی منظوری توں بعد {{GENDER:$2|ورتݨ آلا|ورتݨ آلی}} $8 {{PLURAL:$8|واری|واریاں}} لاگ ان تھیا، آخری لاگ ان $9 کوں ہئی۔ $10۔",
+	"logentry-legallogin-login": "{{GENDER:$2|ورتن آلا}} $1 آخری منظوری توں بعد $5 {{PLURAL:$5|واری|واریاں}} لاگ ان تھیا ہے، $6 تے منظوری لوڑ ہئی: $7۔ $4۔ $8۔",
+	"right-legallogin-view-log": "منظور شدہ قانونی لاگ ان پالیسیاں ویکھو",
+	"action-legallogin-view-log": "منظور تھیاں Legal Login پالیسیاں ݙیکھو",
+	"right-legallogin-bypass": "بچ کے لنگھݨ دی اجازت آلے گروہاں کیتے جانچ توں بچ کے لنگھو",
+	"action-legallogin-bypass": "اوہناں گروپاں کیتے جانچ نظر انداز کرو جیہناں کوں نظر انداز کرݨ دی اجازت ہے"
+}
